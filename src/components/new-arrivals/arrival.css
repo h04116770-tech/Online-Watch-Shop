@@ -1,0 +1,40 @@
+.Arrival {
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+}
+.container-cards {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.card {
+    width: 300px;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    transition: 1s;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.card:hover {
+    transform: translatey(-10px);
+    box-shadow: 0px 3px 0px 3px lightgrey;
+}
+.button-pay {
+    width: 120px;
+    height: 40px;
+    border-radius: 10px;
+    background-color: rgb(255, 174, 0);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.button-pay:hover {
+    background: rgb(210, 145, 5);
+    cursor: pointer;
+}

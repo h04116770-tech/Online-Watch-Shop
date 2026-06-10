@@ -1,0 +1,23 @@
+.About {
+    min-height: 600px;
+    display: flex;
+    padding-bottom: 50px;
+}
+.about-side {
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+}
+.images-side {
+    min-height: 100%;
+    display: flex;
+    align-items: center;
+}
+.main-picture {
+    width: 400px;
+    height: 550px;
+    border-radius: 15px;
+    background-image: url(./about\ watch.png);
+    background-position: center;
+    background-size: cover;
+}

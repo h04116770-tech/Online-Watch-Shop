@@ -1,0 +1,27 @@
+.Navbar {
+    height: 100px;
+    background-color: white;
+}
+.logo-con {
+    display: flex;
+    align-items: center;
+}
+.logo {
+    width: 90px;
+    height: 90px;
+    background: url(./watch-logo.png);
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    border-radius: 50%;
+}
+.pages-con {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.basketUser-con {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
